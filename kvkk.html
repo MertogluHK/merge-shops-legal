@@ -25,7 +25,7 @@
       <p class="meta">
         Uygulama: <strong>Merge &amp; Shops</strong> &middot;
         Veri Sorumlusu: <strong>gemCK</strong> &middot;
-        Yürürlük Tarihi: 8 Aralık 2026
+        Yürürlük Tarihi: 19 Aralık 2026
       </p>
 
       <div class="notice">
@@ -45,18 +45,21 @@
         <li><strong>İletişim E-posta Adresi:</strong> <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a></li>
       </ul>
 
-      <h2>2. İşlenen Kişisel Veriler ve Doğrudan Veri Toplama Politikamız</h2>
+      <h2>2. İşlenen Kişisel Veriler ve Veri Toplama Politikamız</h2>
       <p>
-        <strong>Merge &amp; Shops üyelik veya hesap açma zorunluluğu içermez.</strong> gemCK olarak ad, soyad,
-        T.C. kimlik numarası, telefon numarası, rehber, fotoğraf veya kesin GPS konumu gibi doğrudan kimlik
-        belirleyici kişisel verileri talep etmiyor ve kendi sunucularımızda saklamıyoruz.
+        <strong>Merge &amp; Shops e-posta, şifre veya sosyal medya ile üyelik zorunluluğu içermez.</strong> gemCK olarak
+        gerçek ad-soyad, T.C. kimlik numarası, telefon numarası, rehber, fotoğraf veya kesin GPS konumu gibi doğrudan
+        kimlik belirleyici kişisel verileri talep etmiyor ve saklamıyoruz.
       </p>
       <p>
-        Oyun ilerlemeniz (açılan dükkanlar, eşyalar, oyun içi para bakiyesi, ses ayarları vb.) yalnızca
-        kendi cihazınızda yerel olarak saklanır. Uygulamayı cihazınızdan kaldırdığınızda bu yerel kayıtlar silinir.
+        Oyun ilerlemeniz (açılan dükkanlar, eşyalar, oyun içi para bakiyesi, seviye, ses ayarları vb.) cihazınızda yerel
+        olarak saklanır; ayrıca bulut yedekleme, oyun içi posta kutusu hediyeleri ve Global Sıralama özelliklerinin
+        çalışabilmesi için <strong>Supabase</strong> (AB / Londra, <code>eu-west-2</code>) altyapısında HTTPS/TLS ile
+        şifrelenerek saklanır:
       </p>
-      <p>Ancak aşağıdaki üçüncü taraf hizmetler ve doğrudan destek iletişimi kapsamında sınırlı veriler işlenebilir:</p>
       <ul>
+        <li><strong>Anonim Oyuncu Kimliği ve Bulut Kayıt (Supabase):</strong> Rastgele oluşturulan uygulama içi Oyuncu ID (ör. <code>MS-XXXXXX</code>), tek yönlü özetlenmiş (hash) cihaz doğrulama anahtarı, sıkıştırılmış bulut oyun kaydı, oyuncu seviyesi, Merge Rush en yüksek skoru, alınan posta kutusu hediye kayıtları, uygulama sürümü ve platform bilgisi.</li>
+        <li><strong>Kullanıcı Adı (Global Sıralama):</strong> Sizin belirlediğiniz oyun içi takma ad. Kullanıcı adınız, seviyeniz ve Merge Rush en yüksek skorunuz Global Sıralama listesinde diğer oyunculara görünebilir; lütfen kullanıcı adı olarak gerçek adınızı veya kişisel bilginizi yazmayınız.</li>
         <li><strong>Reklam Hizmetleri (Unity Ads):</strong> Ödüllü video reklamların gösterilmesi, reklam performansının ölçülmesi ve sahteciliğin önlenmesi amacıyla Unity Technologies tarafından reklam kimliği (GAID / IDFA - iOS'ta izninize bağlı olarak), IP adresi, yaklaşık konum (ülke/bölge), cihaz modeli, işletim sistemi sürümü ve reklam etkileşim bilgileri otomatik olarak işlenebilir.</li>
         <li><strong>Uygulama İçi Satın Almalar:</strong> Google Play veya Apple App Store üzerinden yapılan isteğe bağlı satın alma ve abonelik ödemeleri tamamen ilgili mağaza tarafından işlenir. Kart veya banka bilgileriniz gemCK ile paylaşılmaz.</li>
         <li><strong>Destek İletişimi:</strong> <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a> adresine e-posta göndermeniz halinde e-posta adresiniz ve mesaj içeriğiniz yalnızca talebinizi yanıtlamak amacıyla kullanılır.</li>
@@ -65,6 +68,7 @@
       <h2>3. Kişisel Verilerin İşlenme Amaçları</h2>
       <ul>
         <li>Oyunun çalışmasının sağlanması, hata tespiti ve performansın iyileştirilmesi;</li>
+        <li>Bulut kayıt yedekleme/geri yükleme, oyun içi posta kutusu hediye dağıtımı ve Global Sıralama hizmetlerinin sunulması;</li>
         <li>Kullanıcının isteğine bağlı ödüllü reklamların sunulması ve oyun içi ödüllerin tanımlanması;</li>
         <li>Uygulama içi satın alma ve aboneliklerin doğrulanması ve geri yüklenmesi;</li>
         <li>Kullanıcı destek ve KVKK kapsamındaki başvuruların yanıtlanması;</li>
@@ -73,13 +77,14 @@
 
       <h2>4. Kişisel Verilerin Aktarılması (Yurt İçi / Yurt Dışı)</h2>
       <p>
-        gemCK kendi veri tabanında oyuncu verisi tutmaz ve kişisel verilerinizi üçüncü kişilere satmaz.
-        Bununla birlikte, reklam gösterimi ve ödeme/mağaza altyapısının çalışabilmesi için yukarıda belirtilen
-        teknik veriler, ilgili sağlayıcıların kendi gizlilik politikaları çerçevesinde yurt dışında yerleşik
-        üçüncü taraf hizmet sağlayıcılara (<strong>Unity Technologies</strong>, <strong>Google LLC</strong>,
-        <strong>Apple Inc.</strong>) aktarılabilir.
+        gemCK kişisel verilerinizi üçüncü kişilere satmaz. Bulut kayıt, posta kutusu, liderlik tablosu, reklam gösterimi
+        ve ödeme/mağaza altyapısının çalışabilmesi için yukarıda belirtilen teknik ve oyun verileri, ilgili sağlayıcıların
+        kendi gizlilik politikaları çerçevesinde yurt dışında yerleşik hizmet sağlayıcılara (<strong>Supabase Inc.</strong>
+        — AB / Londra <code>eu-west-2</code>, <strong>Unity Technologies</strong>, <strong>Google LLC</strong>,
+        <strong>Apple Inc.</strong>) HTTPS/TLS şifrelemesi ile aktarılabilir.
       </p>
       <ul>
+        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Gizlilik Politikası</a></li>
         <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Gizlilik Politikası</a></li>
         <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
         <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Gizlilik Politikası</a></li>
@@ -106,7 +111,16 @@
         <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme.</li>
       </ul>
 
-      <h2>7. Başvuru ve Reklam Tercihleri</h2>
+      <h2 id="veri-silme">7. Veri Silme Talebi, Başvuru ve Reklam Tercihleri</h2>
+      <div class="notice">
+        <strong>Veri Silme Talebi:</strong> Oyun içi Posta Kutusu / Ayarlar ekranında yer alan
+        <strong>Oyuncu ID</strong> bilginizi (ör. <code>MS-XXXXXX</code>) yazarak
+        <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a> adresine e-posta göndermeniz halinde;
+        Supabase veritabanında saklanan tüm bulut kayıt, kullanıcı adı, posta kutusu ve liderlik tablosu verileriniz
+        (<code>players</code>, <code>player_saves</code>, <code>gift_claims</code>) en geç <strong>7 iş günü</strong>
+        içinde kalıcı olarak silinir ve size onay e-postası iletilir. Cihazınızdaki yerel kaydı temizlemek için
+        uygulamayı kaldırabilir veya cihaz ayarlarından uygulama verilerini silebilirsiniz.
+      </div>
       <p>
         Kişiselleştirilmiş reklam tercihlerinizi cihazınızın ayarlarından (iOS: <em>Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip</em>;
         Android: <em>Ayarlar &gt; Google &gt; Reklamlar</em>) dilediğiniz zaman kapatabilirsiniz.

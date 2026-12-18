@@ -25,7 +25,7 @@
       <p class="meta">
         Application: <strong>Merge &amp; Shops</strong> &middot;
         Developer: <strong>gemCK</strong> &middot;
-        Effective Date: December 8, 2026
+        Effective Date: December 19, 2026
       </p>
 
       <div class="notice">
@@ -38,17 +38,24 @@
         when you play the mobile game <strong>Merge &amp; Shops</strong> (the "App") on Android and iOS devices.
       </p>
 
-      <h2>1. Information We Collect Directly</h2>
+      <h2>1. Information We Collect &amp; Cloud Services (Supabase)</h2>
       <p>
-        <strong>Merge &amp; Shops does not require account registration or login.</strong> We do not directly
-        collect, ask for, or store personally identifiable information such as your name, home address,
+        <strong>Merge &amp; Shops does not require email, password, or social account registration.</strong> We do not
+        directly collect, ask for, or store personally identifiable information such as your real name, home address,
         phone number, contacts, photos, or precise GPS location.
       </p>
       <p>
         Your gameplay progress (such as unlocked shops, board items, currency balances, audio settings,
-        and active pass timestamps) is stored locally on your device using standard local storage
-        (<code>PlayerPrefs</code> / local device storage). Uninstalling the App removes this local game data.
+        and active pass timestamps) is stored locally on your device (<code>PlayerPrefs</code> / local storage)
+        and automatically backed up to our cloud database hosted on <strong>Supabase</strong> (EU / London,
+        <code>eu-west-2</code>) over encrypted HTTPS/TLS connections so your progress, mailbox rewards, and
+        leaderboard rankings work reliably:
       </p>
+      <ul>
+        <li><strong>Anonymous Player ID &amp; Device Secret Hash:</strong> A randomly generated app-scoped Player ID (format: <code>MS-XXXXXX</code>) and a one-way hashed device secret used to authenticate cloud saves, mailbox gifts, and score submissions.</li>
+        <li><strong>Username:</strong> A display name chosen by you. Your username, player level, and Merge Rush best score may be displayed publicly on the in-game Global Leaderboard. Please do not use your real name or personal information as your username.</li>
+        <li><strong>Gameplay &amp; Cloud Save Data:</strong> Compressed cloud save snapshots (shops, inventory, currencies, level, missions), claimed mailbox gift records, app version, and platform type.</li>
+      </ul>
 
       <h2>2. Third-Party Advertising (Unity Ads)</h2>
       <p>
@@ -83,9 +90,10 @@
       </ul>
 
       <h2>4. How Information Is Used</h2>
-      <p>Information processed through our third-party partners is used solely to:</p>
+      <p>Information processed by gemCK and our third-party partners is used solely to:</p>
       <ul>
         <li>Operate, maintain, and improve the stability and performance of the App;</li>
+        <li>Provide automatic cloud save backup/restore, in-game mailbox gift delivery, and the Global Leaderboard;</li>
         <li>Deliver optional rewarded advertisements and credit in-game rewards;</li>
         <li>Validate and restore in-app purchases and subscriptions;</li>
         <li>Detect fraud, abuse, or technical issues and comply with legal obligations.</li>
@@ -100,19 +108,23 @@
         <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a> so we can promptly address the request.
       </p>
 
-      <h2>6. Your Privacy Choices &amp; Rights (GDPR, CCPA &amp; KVKK)</h2>
+      <h2 id="data-deletion">6. Your Privacy Choices, Rights &amp; Data Deletion (GDPR, CCPA &amp; KVKK)</h2>
       <p>Depending on your region (including the EEA, UK, California, and T&uuml;rkiye), you have rights regarding your personal data:</p>
       <ul>
         <li><strong>Opt Out of Personalized Ads:</strong> On iOS, manage tracking via <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>. On Android, manage ad personalization via <em>Settings &gt; Google &gt; Ads</em>.</li>
-        <li><strong>Delete Local Data:</strong> You can delete all locally saved game progress at any time by clearing the App's data or uninstalling Merge &amp; Shops from your device.</li>
-        <li><strong>Access, Deletion &amp; Objection Requests:</strong> Because we do not operate user accounts or store personal profiles on our own servers, most data requests relating to advertising can be exercised directly through your device settings or Unity's privacy portal. For any inquiry directed to gemCK, email us at <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a>.</li>
+        <li><strong>Delete Local Data:</strong> You can delete all locally saved game progress at any time by clearing the App's storage or uninstalling Merge &amp; Shops from your device.</li>
+        <li><strong>Request Deletion of Cloud &amp; Leaderboard Data:</strong> To permanently delete all cloud save snapshots, your username, mailbox records, and Global Leaderboard entries stored on Supabase, email <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a> with the subject <code>Data Deletion Request - Merge Shops</code> and include your in-game <strong>Player ID</strong> (format: <code>MS-XXXXXX</code>, found in the in-game Mailbox / Settings screen). We will permanently delete your server records (<code>players</code>, <code>player_saves</code>, and <code>gift_claims</code>) within <strong>7 business days</strong> and send confirmation.</li>
+        <li><strong>Access &amp; Objection Requests:</strong> Advertising-related requests can also be exercised via your device settings or Unity's privacy portal. For any inquiry directed to gemCK, email <a href="mailto:gemCK.games@hotmail.com">gemCK.games@hotmail.com</a>.</li>
       </ul>
 
       <h2>7. Data Retention &amp; Security</h2>
       <p>
-        We do not maintain external player databases. Local game data remains on your device until you clear
-        it or uninstall the App. Third-party service providers (Unity Ads, Google Play, Apple App Store)
-        retain data according to their own published privacy policies and applicable laws.
+        All gameplay data transmitted between the App and <strong>Supabase</strong> (EU / London, <code>eu-west-2</code>)
+        is encrypted in transit using HTTPS/TLS, and database tables are protected with Row Level Security (RLS).
+        Cloud save and leaderboard records are retained only as long as needed to provide these features or until
+        you request deletion. Local game data remains on your device until you clear it or uninstall the App.
+        Third-party service providers (<strong>Supabase</strong>, <strong>Unity Ads</strong>, <strong>Google Play</strong>,
+        <strong>Apple App Store</strong>) process data according to their own published privacy policies (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>).
       </p>
 
       <h2>8. Support Communications</h2>
